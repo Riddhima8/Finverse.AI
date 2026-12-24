@@ -1,0 +1,179 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "AAPL Corp",
+      "sector": "Technology",
+      "type": "company",
+      "id": "AAPL"
+    },
+    {
+      "name": "Microsoft Corp.",
+      "sector": "Technology",
+      "type": "company",
+      "id": "MSFT"
+    },
+    {
+      "name": "NVIDIA Corp.",
+      "sector": "Semiconductors",
+      "type": "company",
+      "id": "NVDA"
+    },
+    {
+      "name": "Alphabet Inc.",
+      "sector": "Technology",
+      "type": "company",
+      "id": "GOOGL"
+    },
+    {
+      "name": "Amazon.com Inc.",
+      "sector": "Consumer Cyclical",
+      "type": "company",
+      "id": "AMZN"
+    },
+    {
+      "name": "Tesla Inc.",
+      "sector": "Automotive",
+      "type": "company",
+      "id": "TSLA"
+    },
+    {
+      "name": "Taiwan Semiconductor",
+      "sector": "Semiconductors",
+      "type": "company",
+      "id": "TSMC"
+    },
+    {
+      "name": "Technology",
+      "type": "industry",
+      "id": "Technology"
+    },
+    {
+      "name": "Semiconductors",
+      "type": "industry",
+      "id": "Semiconductors"
+    },
+    {
+      "name": "Cloud Computing",
+      "type": "industry",
+      "id": "Cloud Computing"
+    },
+    {
+      "name": "Tim Cook",
+      "role": "CEO",
+      "type": "person",
+      "id": "Tim Cook"
+    },
+    {
+      "name": "Satya Nadella",
+      "role": "CEO",
+      "type": "person",
+      "id": "Satya Nadella"
+    },
+    {
+      "name": "Jensen Huang",
+      "role": "CEO",
+      "type": "person",
+      "id": "Jensen Huang"
+    },
+    {
+      "name": "Enterprise AI Capex Cycle",
+      "type": "event",
+      "id": "AI Boom"
+    },
+    {
+      "name": "Fed Funds & Treasury Yields",
+      "type": "metric",
+      "id": "Interest Rates"
+    },
+    {
+      "name": "Software",
+      "type": "industry",
+      "id": "Software"
+    }
+  ],
+  "links": [
+    {
+      "relation": "competition",
+      "source": "AAPL",
+      "target": "MSFT"
+    },
+    {
+      "relation": "part_of",
+      "source": "AAPL",
+      "target": "Technology"
+    },
+    {
+      "relation": "operates_in",
+      "source": "AAPL",
+      "target": "Software"
+    },
+    {
+      "relation": "competition",
+      "source": "MSFT",
+      "target": "GOOGL"
+    },
+    {
+      "relation": "part_of",
+      "source": "MSFT",
+      "target": "Cloud Computing"
+    },
+    {
+      "relation": "part_of",
+      "source": "NVDA",
+      "target": "Semiconductors"
+    },
+    {
+      "relation": "competition",
+      "source": "AMZN",
+      "target": "MSFT"
+    },
+    {
+      "relation": "part_of",
+      "source": "AMZN",
+      "target": "Cloud Computing"
+    },
+    {
+      "relation": "supply_chain",
+      "source": "TSMC",
+      "target": "AAPL"
+    },
+    {
+      "relation": "supply_chain",
+      "source": "TSMC",
+      "target": "NVDA"
+    },
+    {
+      "relation": "leads",
+      "source": "Tim Cook",
+      "target": "AAPL"
+    },
+    {
+      "relation": "leads",
+      "source": "Satya Nadella",
+      "target": "MSFT"
+    },
+    {
+      "relation": "leads",
+      "source": "Jensen Huang",
+      "target": "NVDA"
+    },
+    {
+      "relation": "catalyst_for",
+      "source": "AI Boom",
+      "target": "NVDA"
+    },
+    {
+      "relation": "catalyst_for",
+      "source": "AI Boom",
+      "target": "MSFT"
+    },
+    {
+      "relation": "macro_sensitivity",
+      "source": "Interest Rates",
+      "target": "TSLA"
+    }
+  ]
+}
